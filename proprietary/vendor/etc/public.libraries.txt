@@ -1,0 +1,7 @@
+libOpenCL.so
+libnir_neon_driver_ndk.mtk.vndk.so
+libcmdl_ndk.mtk.vndk.so
+libarmnn_ndk.mtk.vndk.so
+libaiboost.so
+libneuron_runtime.5.so
+libneuron_adapter_mgvi.so

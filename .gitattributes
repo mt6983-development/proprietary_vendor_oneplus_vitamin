@@ -1,0 +1,2 @@
+proprietary/vendor/lib64/mt6983/libaibc_tuning.so filter=lfs diff=lfs merge=lfs -text
+radio/* filter=lfs diff=lfs merge=lfs -text
